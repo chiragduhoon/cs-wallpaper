@@ -3,13 +3,13 @@
 <!-- TODAY:START -->
 ### Today's revision (2026-12-04)
 
-**Valid Parentheses**, Easy  ·  Stack
+**Palindrome Number**, ?  ·  DSA
 
-- **When you see:** brackets nesting correctly
-- **Approach:** Stack: push every opener; on a closer, the stack top must be its matching opener — pop it, or fail. Success = string ends with an empty stack. Nesting means 'last opened, first closed', which is literally what a stack is.
-- **Complexity:** O(n)
+- **When you see:** is the number a palindrome — without strings?
+- **Approach:** Reverse only the BACK HALF of the number: pop digits into 'rev' until rev ≥ what's left. Palindrome if they're equal (even length) or equal after dropping rev's last digit (odd length). Half-reversal dodges the overflow problem a full reversal would have.
+- **Complexity:** O(digits)
 
-<sub>revise  ·  solved 2026-05-31  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
+<sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
 
 ![Today's wallpaper: a solved LeetCode problem with the pattern hint on the left and my own C++ solution on the right](docs/wallpaper-example.png)
