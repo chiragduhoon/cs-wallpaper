@@ -1,5 +1,17 @@
 # DSA Revision Wallpaper
 
+<!-- TODAY:START -->
+### Today's revision (2026-12-04)
+
+**Valid Parentheses**, Easy  ·  Stack
+
+- **When you see:** brackets nesting correctly
+- **Approach:** Stack: push every opener; on a closer, the stack top must be its matching opener — pop it, or fail. Success = string ends with an empty stack. Nesting means 'last opened, first closed', which is literally what a stack is.
+- **Complexity:** O(n)
+
+<sub>revise  ·  solved 2026-05-31  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
+<!-- TODAY:END -->
+
 ![Today's wallpaper: a solved LeetCode problem with the pattern hint on the left and my own C++ solution on the right](docs/wallpaper-example.png)
 
 Every day, your desktop shows a problem **you already solved** —
@@ -38,6 +50,7 @@ keeps the current wallpaper.
 | `solved.json` | solved-list snapshot from GitHub (auto-refreshed) |
 | `cache/` | downloaded solutions + READMEs (auto-filled) |
 | `today.png` | the rendered wallpaper (auto-generated) |
+| `daily.py` | GitHub Action job: records each day's pick in this README and [docs/revision-log.md](docs/revision-log.md) |
 
 ## Scheduling (already set up)
 
