@@ -5,3 +5,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | Date | Problem | Category |
 |---|---|---|
 | 2026-12-04 | Valid Parentheses | Easy  ·  Stack |
+| 2026-12-05 | Permutation in String | ?  ·  DSA |

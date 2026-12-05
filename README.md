@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-04)
+### Today's revision (2026-12-05)
 
-**Palindrome Number**, ?  ·  DSA
+**Permutation in String**, ?  ·  DSA
 
-- **When you see:** is the number a palindrome — without strings?
-- **Approach:** Reverse only the BACK HALF of the number: pop digits into 'rev' until rev ≥ what's left. Palindrome if they're equal (even length) or equal after dropping rev's last digit (odd length). Half-reversal dodges the overflow problem a full reversal would have.
-- **Complexity:** O(digits)
+- **When you see:** does s2 contain a rearrangement of s1?
+- **Approach:** A permutation is just an anagram — so slide a window of s1's length over s2 and compare letter counts, updating two entries per slide. This is Find-All-Anagrams asked as a yes/no. Recognizing 'permutation = anagram = same counts' is the entire problem.
+- **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
