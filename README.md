@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-05)
+### Today's revision (2026-12-06)
 
-**Permutation in String**, ?  ·  DSA
+**Permutations**, Medium  ·  Backtracking
 
-- **When you see:** does s2 contain a rearrangement of s1?
-- **Approach:** A permutation is just an anagram — so slide a window of s1's length over s2 and compare letter counts, updating two entries per slide. This is Find-All-Anagrams asked as a yes/no. Recognizing 'permutation = anagram = same counts' is the entire problem.
-- **Complexity:** O(n)
+- **When you see:** all orderings of the array
+- **Approach:** Unlike subsets, every level considers ALL unused elements — track them with a used[] array (or swap-in-place). Choose, mark, recurse, unmark. n! outputs exist, so nothing beats n!; the skeleton just enumerates them cleanly.
+- **Complexity:** O(n · n!)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->

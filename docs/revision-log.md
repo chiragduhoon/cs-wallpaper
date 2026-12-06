@@ -6,3 +6,4 @@ One problem a day, picked by [daily.py](../daily.py).
 |---|---|---|
 | 2026-12-04 | Valid Parentheses | Easy  ·  Stack |
 | 2026-12-05 | Permutation in String | ?  ·  DSA |
+| 2026-12-06 | Permutations | Medium  ·  Backtracking |
