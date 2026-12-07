@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-06)
+### Today's revision (2026-12-07)
 
-**Permutations**, Medium  ·  Backtracking
+**Pow(x, n)**, Medium  ·  Math
 
-- **When you see:** all orderings of the array
-- **Approach:** Unlike subsets, every level considers ALL unused elements — track them with a used[] array (or swap-in-place). Choose, mark, recurse, unmark. n! outputs exist, so nothing beats n!; the skeleton just enumerates them cleanly.
-- **Complexity:** O(n · n!)
+- **When you see:** x to the power n, fast — n can be huge or negative
+- **Approach:** Square-and-multiply: x¹³ = x⁸·x⁴·x¹ — follow n's binary digits, squaring x each round and multiplying the answer in when the bit is 1. Negative n → invert x and negate n, using long long because −INT_MIN overflows int. That overflow IS the hidden test case.
+- **Complexity:** O(log n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
