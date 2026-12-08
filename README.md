@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-07)
+### Today's revision (2026-12-08)
 
-**Pow(x, n)**, Medium  ·  Math
+**Power of Two**, Easy  ·  Bit Manipulation
 
-- **When you see:** x to the power n, fast — n can be huge or negative
-- **Approach:** Square-and-multiply: x¹³ = x⁸·x⁴·x¹ — follow n's binary digits, squaring x each round and multiplying the answer in when the bit is 1. Negative n → invert x and negate n, using long long because −INT_MIN overflows int. That overflow IS the hidden test case.
-- **Complexity:** O(log n)
+- **When you see:** is n a power of two?
+- **Approach:** A power of two has exactly ONE bit set. n & (n-1) deletes the lowest set bit — if that leaves zero, there was only one bit. One expression, plus the n > 0 guard (zero and negatives sneak through otherwise).
+- **Complexity:** O(1)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
