@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-08)
+### Today's revision (2026-12-09)
 
-**Power of Two**, Easy  ·  Bit Manipulation
+**Product of Array Except Self**, ?  ·  DSA
 
-- **When you see:** is n a power of two?
-- **Approach:** A power of two has exactly ONE bit set. n & (n-1) deletes the lowest set bit — if that leaves zero, there was only one bit. One expression, plus the n > 0 guard (zero and negatives sneak through otherwise).
-- **Complexity:** O(1)
+- **When you see:** product of everything except me, no division
+- **Approach:** Two sweeps: left-to-right writes 'product of everything before me' into the answer; right-to-left multiplies in 'product of everything after me' using one running variable. Division fails on zeros — this never touches it.
+- **Complexity:** O(n) · O(1) extra
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
