@@ -10,3 +10,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-07 | Pow(x, n) | Medium  ·  Math |
 | 2026-12-08 | Power of Two | Easy  ·  Bit Manipulation |
 | 2026-12-09 | Product of Array Except Self | ?  ·  DSA |
+| 2026-12-10 | Range Sum Query - Immutable | ?  ·  DSA |

@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-09)
+### Today's revision (2026-12-10)
 
-**Product of Array Except Self**, ?  ·  DSA
+**Range Sum Query - Immutable**, ?  ·  DSA
 
-- **When you see:** product of everything except me, no division
-- **Approach:** Two sweeps: left-to-right writes 'product of everything before me' into the answer; right-to-left multiplies in 'product of everything after me' using one running variable. Division fails on zeros — this never touches it.
-- **Complexity:** O(n) · O(1) extra
+- **When you see:** many range-sum questions, data never changes
+- **Approach:** Precompute prefix sums once: pre[i] = sum of the first i elements. Any range sum is then one subtraction: sum(l..r) = pre[r+1] − pre[l]. Build-once-answer-forever — the simplest example of precompute/query separation.
+- **Complexity:** O(n) build · O(1) query
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
