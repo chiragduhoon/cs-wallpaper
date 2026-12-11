@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-10)
+### Today's revision (2026-12-12)
 
-**Range Sum Query - Immutable**, ?  ·  DSA
+**Remove Duplicates from Sorted Array**, ?  ·  DSA
 
-- **When you see:** many range-sum questions, data never changes
-- **Approach:** Precompute prefix sums once: pre[i] = sum of the first i elements. Any range sum is then one subtraction: sum(l..r) = pre[r+1] − pre[l]. Build-once-answer-forever — the simplest example of precompute/query separation.
-- **Complexity:** O(n) build · O(1) query
+- **When you see:** dedupe a sorted array in place
+- **Approach:** Sorted means duplicates are neighbors. Writer pointer accepts an element only if it differs from the last written one. Return the writer position — it's the new length.
+- **Complexity:** O(n) · O(1) space
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
