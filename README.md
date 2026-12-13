@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-12)
+### Today's revision (2026-12-13)
 
-**Remove Duplicates from Sorted Array**, ?  ·  DSA
+**Remove Duplicates from Sorted List**, Easy  ·  Linked List
 
-- **When you see:** dedupe a sorted array in place
-- **Approach:** Sorted means duplicates are neighbors. Writer pointer accepts an element only if it differs from the last written one. Return the writer position — it's the new length.
-- **Complexity:** O(n) · O(1) space
+- **When you see:** dedupe a sorted linked list
+- **Approach:** Sorted means duplicates sit next to each other. Walk once: if the next node equals the current, splice it out (cur->next = cur->next->next); otherwise advance. Only advance when NOT deleting — a triple would survive otherwise.
+- **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
