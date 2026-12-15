@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-14)
+### Today's revision (2026-12-16)
 
-**Remove Element**, ?  ·  DSA
+**Reverse Integer**, ?  ·  DSA
 
-- **When you see:** remove all copies of a value, in place
-- **Approach:** Writer pointer keeps everything that isn't the target value. The simplest member of the reader/writer family — same skeleton as Move Zeroes and Remove Duplicates.
-- **Complexity:** O(n) · O(1) space
+- **When you see:** reverse digits with overflow rules
+- **Approach:** Pop the last digit with % 10, push it onto the result with result*10 + digit, shrink x with / 10. The whole problem is really the overflow check: before pushing, verify result won't exceed INT_MAX/10 — checking after is already too late.
+- **Complexity:** O(digits)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
