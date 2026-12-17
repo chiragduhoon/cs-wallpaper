@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-16)
+### Today's revision (2026-12-17)
 
-**Reverse Integer**, ?  ·  DSA
+**Reverse Linked List**, ?  ·  DSA
 
-- **When you see:** reverse digits with overflow rules
-- **Approach:** Pop the last digit with % 10, push it onto the result with result*10 + digit, shrink x with / 10. The whole problem is really the overflow check: before pushing, verify result won't exceed INT_MAX/10 — checking after is already too late.
-- **Complexity:** O(digits)
+- **When you see:** reverse a list · building block for many list problems
+- **Approach:** Three pointers: prev, cur, next. Save next, flip cur's arrow to prev, slide everything one step. When cur falls off the end, prev is the new head. Drill this until automatic — palindrome check and reorder-list are built from it.
+- **Complexity:** O(n) time · O(1) space
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
