@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-17)
+### Today's revision (2026-12-18)
 
-**Reverse Linked List**, ?  ·  DSA
+**Reverse String**, ?  ·  DSA
 
-- **When you see:** reverse a list · building block for many list problems
-- **Approach:** Three pointers: prev, cur, next. Save next, flip cur's arrow to prev, slide everything one step. When cur falls off the end, prev is the new head. Drill this until automatic — palindrome check and reorder-list are built from it.
-- **Complexity:** O(n) time · O(1) space
+- **When you see:** reverse in place
+- **Approach:** Two pointers at the ends, swap, move inward. The 'hello world' of two-pointer problems — worth having as pure muscle memory.
+- **Complexity:** O(n) · O(1) space
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
