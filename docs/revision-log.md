@@ -17,3 +17,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-16 | Reverse Integer | ?  ·  DSA |
 | 2026-12-17 | Reverse Linked List | ?  ·  DSA |
 | 2026-12-18 | Reverse String | ?  ·  DSA |
+| 2026-12-19 | Reverse Words in a String | ?  ·  DSA |

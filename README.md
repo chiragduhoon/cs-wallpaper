@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-18)
+### Today's revision (2026-12-19)
 
-**Reverse String**, ?  ·  DSA
+**Reverse Words in a String**, ?  ·  DSA
 
-- **When you see:** reverse in place
-- **Approach:** Two pointers at the ends, swap, move inward. The 'hello world' of two-pointer problems — worth having as pure muscle memory.
-- **Complexity:** O(n) · O(1) space
+- **When you see:** flip word order, clean up spaces
+- **Approach:** Neat trick: reverse the ENTIRE string, then reverse each word individually — the words end up in reversed order but reading normally. Handle extra spaces with a writer pointer compacting as you go. All in place, no split/join allocations.
+- **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
