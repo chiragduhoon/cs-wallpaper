@@ -1,12 +1,12 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-19)
+### Today's revision (2026-12-20)
 
-**Reverse Words in a String**, ?  ·  DSA
+**Roman to Integer**, Easy  ·  Hash Table
 
-- **When you see:** flip word order, clean up spaces
-- **Approach:** Neat trick: reverse the ENTIRE string, then reverse each word individually — the words end up in reversed order but reading normally. Handle extra spaces with a writer pointer compacting as you go. All in place, no split/join allocations.
+- **When you see:** parse roman numerals
+- **Approach:** Map each symbol to its value. Walk the string: if a symbol is SMALLER than the one after it, subtract it (the IV/IX cases); otherwise add it. That one comparison replaces hardcoding all six subtractive pairs.
 - **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
