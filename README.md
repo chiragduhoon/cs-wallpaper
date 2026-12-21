@@ -1,12 +1,12 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-20)
+### Today's revision (2026-12-21)
 
-**Roman to Integer**, Easy  ·  Hash Table
+**Same Tree**, Easy  ·  Tree
 
-- **When you see:** parse roman numerals
-- **Approach:** Map each symbol to its value. Walk the string: if a symbol is SMALLER than the one after it, subtract it (the IV/IX cases); otherwise add it. That one comparison replaces hardcoding all six subtractive pairs.
+- **When you see:** are two trees identical?
+- **Approach:** Recurse both trees in lockstep: both null → true; one null or values differ → false; otherwise both left subtrees must match AND both right subtrees must match. Trees with the same shape compare naturally by walking them together.
 - **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>

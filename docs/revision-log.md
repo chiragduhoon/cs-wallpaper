@@ -19,3 +19,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-18 | Reverse String | ?  ·  DSA |
 | 2026-12-19 | Reverse Words in a String | ?  ·  DSA |
 | 2026-12-20 | Roman to Integer | Easy  ·  Hash Table |
+| 2026-12-21 | Same Tree | Easy  ·  Tree |
