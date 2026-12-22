@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-21)
+### Today's revision (2026-12-22)
 
-**Same Tree**, Easy  ·  Tree
+**Search Insert Position**, Easy  ·  Binary Search
 
-- **When you see:** are two trees identical?
-- **Approach:** Recurse both trees in lockstep: both null → true; one null or values differ → false; otherwise both left subtrees must match AND both right subtrees must match. Trees with the same shape compare naturally by walking them together.
-- **Complexity:** O(n)
+- **When you see:** where would the target go in a sorted array?
+- **Approach:** This is lower_bound: the first position whose value is ≥ target. The 'first true' binary search template answers it directly — and in C++ it's literally one library call.
+- **Complexity:** O(log n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
