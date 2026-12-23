@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-22)
+### Today's revision (2026-12-23)
 
-**Search Insert Position**, Easy  ·  Binary Search
+**Search a 2D Matrix**, ?  ·  DSA
 
-- **When you see:** where would the target go in a sorted array?
-- **Approach:** This is lower_bound: the first position whose value is ≥ target. The 'first true' binary search template answers it directly — and in C++ it's literally one library call.
-- **Complexity:** O(log n)
+- **When you see:** each row sorted AND row starts ascending
+- **Approach:** The matrix is really one long sorted array cut into rows. Binary search over indexes 0..m·n−1, converting each mid to a cell with row = mid / cols, col = mid % cols. One search, no cleverness about rows needed.
+- **Complexity:** O(log mn)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
