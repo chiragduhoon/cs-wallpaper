@@ -22,3 +22,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-21 | Same Tree | Easy  ·  Tree |
 | 2026-12-22 | Search Insert Position | Easy  ·  Binary Search |
 | 2026-12-23 | Search a 2D Matrix | ?  ·  DSA |
+| 2026-12-24 | Search a 2D Matrix II | ?  ·  DSA |

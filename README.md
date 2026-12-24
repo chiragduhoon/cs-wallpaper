@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-23)
+### Today's revision (2026-12-24)
 
-**Search a 2D Matrix**, ?  ·  DSA
+**Search a 2D Matrix II**, ?  ·  DSA
 
-- **When you see:** each row sorted AND row starts ascending
-- **Approach:** The matrix is really one long sorted array cut into rows. Binary search over indexes 0..m·n−1, converting each mid to a cell with row = mid / cols, col = mid % cols. One search, no cleverness about rows needed.
-- **Complexity:** O(log mn)
+- **When you see:** rows sorted AND columns sorted (but not flattened-sorted)
+- **Approach:** Staircase walk from the TOP-RIGHT corner: current value too big → step left (kills a column); too small → step down (kills a row). Every step permanently eliminates a full row or column, so at most m+n steps. The corner choice is everything — top-left has no such elimination property.
+- **Complexity:** O(m + n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
