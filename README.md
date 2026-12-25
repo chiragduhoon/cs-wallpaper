@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-24)
+### Today's revision (2026-12-25)
 
-**Search a 2D Matrix II**, ?  ·  DSA
+**Search in Rotated Sorted Array**, ?  ·  DSA
 
-- **When you see:** rows sorted AND columns sorted (but not flattened-sorted)
-- **Approach:** Staircase walk from the TOP-RIGHT corner: current value too big → step left (kills a column); too small → step down (kills a row). Every step permanently eliminates a full row or column, so at most m+n steps. The corner choice is everything — top-left has no such elimination property.
-- **Complexity:** O(m + n)
+- **When you see:** sorted array rotated at an unknown point
+- **Approach:** At every mid, one half is always properly sorted — figure out which by comparing a[lo] with a[mid]. If the target's value fits inside the sorted half's range, search there; otherwise search the other half. Rotation breaks sortedness, but never in both halves at once.
+- **Complexity:** O(log n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
