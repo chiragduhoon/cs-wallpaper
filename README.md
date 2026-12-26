@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-25)
+### Today's revision (2026-12-26)
 
-**Search in Rotated Sorted Array**, ?  ·  DSA
+**Set Matrix Zeroes**, ?  ·  DSA
 
-- **When you see:** sorted array rotated at an unknown point
-- **Approach:** At every mid, one half is always properly sorted — figure out which by comparing a[lo] with a[mid]. If the target's value fits inside the sorted half's range, search there; otherwise search the other half. Rotation breaks sortedness, but never in both halves at once.
-- **Complexity:** O(log n)
+- **When you see:** zero out rows/columns containing a zero, O(1) space
+- **Approach:** Use the first row and first column AS the markers: a zero at (r, c) marks row r's first cell and column c's first cell. Second pass zeros everything marked. Two flags remember whether the first row/column themselves need clearing — handle them LAST, or the markers get destroyed early.
+- **Complexity:** O(mn) · O(1) space
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
