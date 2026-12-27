@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-26)
+### Today's revision (2026-12-27)
 
-**Set Matrix Zeroes**, ?  ·  DSA
+**Shuffle the Array**, ?  ·  DSA
 
-- **When you see:** zero out rows/columns containing a zero, O(1) space
-- **Approach:** Use the first row and first column AS the markers: a zero at (r, c) marks row r's first cell and column c's first cell. Second pass zeros everything marked. Two flags remember whether the first row/column themselves need clearing — handle them LAST, or the markers get destroyed early.
-- **Complexity:** O(mn) · O(1) space
+- **When you see:** interleave [x1..xn, y1..yn] into [x1,y1,x2,y2...]
+- **Approach:** Element i of the first half goes to position 2i; element i of the second half goes to 2i+1. Writing the index formula directly beats simulating the shuffle.
+- **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->

@@ -25,3 +25,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-24 | Search a 2D Matrix II | ?  ·  DSA |
 | 2026-12-25 | Search in Rotated Sorted Array | ?  ·  DSA |
 | 2026-12-26 | Set Matrix Zeroes | ?  ·  DSA |
+| 2026-12-27 | Shuffle the Array | ?  ·  DSA |
