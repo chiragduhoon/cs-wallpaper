@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-27)
+### Today's revision (2026-12-28)
 
-**Shuffle the Array**, ?  ·  DSA
+**Single Number**, Easy  ·  Bit Manipulation
 
-- **When you see:** interleave [x1..xn, y1..yn] into [x1,y1,x2,y2...]
-- **Approach:** Element i of the first half goes to position 2i; element i of the second half goes to 2i+1. Writing the index formula directly beats simulating the shuffle.
-- **Complexity:** O(n)
+- **When you see:** everything appears twice except one
+- **Approach:** XOR the whole array. x ^ x = 0 and order doesn't matter, so every pair cancels itself and only the loner survives. No map, no sort — the cleanest O(1)-space answer on LeetCode.
+- **Complexity:** O(n) · O(1) space
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
