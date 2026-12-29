@@ -1,12 +1,12 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-28)
+### Today's revision (2026-12-29)
 
-**Single Number**, Easy  ·  Bit Manipulation
+**Sort Colors**, ?  ·  DSA
 
-- **When you see:** everything appears twice except one
-- **Approach:** XOR the whole array. x ^ x = 0 and order doesn't matter, so every pair cancels itself and only the loner survives. No map, no sort — the cleanest O(1)-space answer on LeetCode.
+- **When you see:** sort an array of 0s, 1s, 2s in one pass
+- **Approach:** Dutch flag, three pointers: zeros swap to the front (lo), twos swap to the back (hi), ones walk past. Key detail: after swapping a 2 to the back, do NOT advance mid — the value you just received is unexamined. That's the line everyone gets wrong first try.
 - **Complexity:** O(n) · O(1) space
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
