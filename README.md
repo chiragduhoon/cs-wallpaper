@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-29)
+### Today's revision (2026-12-30)
 
-**Sort Colors**, ?  ·  DSA
+**Sort an Array**, ?  ·  DSA
 
-- **When you see:** sort an array of 0s, 1s, 2s in one pass
-- **Approach:** Dutch flag, three pointers: zeros swap to the front (lo), twos swap to the back (hi), ones walk past. Key detail: after swapping a 2 to the back, do NOT advance mid — the value you just received is unexamined. That's the line everyone gets wrong first try.
-- **Complexity:** O(n) · O(1) space
+- **When you see:** implement O(n log n) sort yourself
+- **Approach:** Merge sort: split in half, sort each half recursively, merge the two sorted halves with two pointers. The merge is the whole algorithm — everything smaller from either side goes first. (Quicksort also works but needs random pivots here, or sorted-input tests TLE it.)
+- **Complexity:** O(n log n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->

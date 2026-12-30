@@ -28,3 +28,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-27 | Shuffle the Array | ?  ·  DSA |
 | 2026-12-28 | Single Number | Easy  ·  Bit Manipulation |
 | 2026-12-29 | Sort Colors | ?  ·  DSA |
+| 2026-12-30 | Sort an Array | ?  ·  DSA |
