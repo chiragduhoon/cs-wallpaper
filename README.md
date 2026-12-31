@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-30)
+### Today's revision (2026-12-31)
 
-**Sort an Array**, ?  ·  DSA
+**Split Array Largest Sum**, ?  ·  DSA
 
-- **When you see:** implement O(n log n) sort yourself
-- **Approach:** Merge sort: split in half, sort each half recursively, merge the two sorted halves with two pointers. The merge is the whole algorithm — everything smaller from either side goes first. (Quicksort also works but needs random pivots here, or sorted-input tests TLE it.)
-- **Complexity:** O(n log n)
+- **When you see:** split into k parts minimizing the biggest part
+- **Approach:** 'Minimize the maximum' is the classic binary-search-the-answer flag. Guess a cap; greedily count how many pieces you need if no piece may exceed it; too many pieces means the cap is too small. Identical skeleton to ship-packages — recognizing the reskin IS the skill.
+- **Complexity:** O(n log sum)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
