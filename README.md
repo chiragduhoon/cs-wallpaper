@@ -1,13 +1,13 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2026-12-31)
+### Today's revision (2027-01-01)
 
-**Split Array Largest Sum**, ?  ·  DSA
+**Squares of a Sorted Array**, ?  ·  DSA
 
-- **When you see:** split into k parts minimizing the biggest part
-- **Approach:** 'Minimize the maximum' is the classic binary-search-the-answer flag. Guess a cap; greedily count how many pieces you need if no piece may exceed it; too many pieces means the cap is too small. Identical skeleton to ship-packages — recognizing the reskin IS the skill.
-- **Complexity:** O(n log sum)
+- **When you see:** sorted array (with negatives) → sorted squares
+- **Approach:** After squaring, the biggest values sit at the two ENDS (large negatives and large positives). Two pointers at the ends, write the bigger square into the output from the back. No sorting needed — the structure survives the squaring.
+- **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>
 <!-- TODAY:END -->
