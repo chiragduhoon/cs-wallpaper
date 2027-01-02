@@ -1,12 +1,12 @@
 # DSA Revision Wallpaper
 
 <!-- TODAY:START -->
-### Today's revision (2027-01-01)
+### Today's revision (2027-01-02)
 
-**Squares of a Sorted Array**, ?  ·  DSA
+**Subarray Sum Equals K**, ?  ·  DSA
 
-- **When you see:** sorted array (with negatives) → sorted squares
-- **Approach:** After squaring, the biggest values sit at the two ENDS (large negatives and large positives). Two pointers at the ends, write the bigger square into the output from the back. No sorting needed — the structure survives the squaring.
+- **When you see:** count subarrays summing to k (negatives allowed)
+- **Approach:** Running prefix sum + a map counting how often each prefix value occurred. At each step, add how many earlier prefixes equal (current − k) — each one is a valid subarray ending here. Seed the map with {0:1}. Sliding window fails here because negatives break the grow/shrink logic; this doesn't care.
 - **Complexity:** O(n)
 
 <sub>revise  ·  from github  ·  93 due of 93 · picked from 93 carded problems in [chiragduhoon/leetcode-solutions](https://github.com/chiragduhoon/leetcode-solutions) · [full history](docs/revision-log.md)</sub>

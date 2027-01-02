@@ -31,3 +31,4 @@ One problem a day, picked by [daily.py](../daily.py).
 | 2026-12-30 | Sort an Array | ?  ·  DSA |
 | 2026-12-31 | Split Array Largest Sum | ?  ·  DSA |
 | 2027-01-01 | Squares of a Sorted Array | ?  ·  DSA |
+| 2027-01-02 | Subarray Sum Equals K | ?  ·  DSA |
